@@ -5,7 +5,7 @@
 **Date:** 12 December 2026
 **Subject:** What IFRS 18 changes, and what it means for our statements, investor briefings and term loan covenant
 
-All amounts are Rs. million. FY 2026 figures come from our Excel model (`Saher_Distributors_FS_FY2026_IAS1_IAS7.xlsx`), prepared under current IAS 1 and IAS 7. The IFRS 18 view of FY 2026 is a *pro forma illustration*, not a statutory restatement.
+All amounts are Rs. million. FY 2026 figures come from our Excel model (`Saher_Distributors_FS_FY2026_IAS1_IAS7.xlsx`), prepared under current IAS 1 and IAS 7. The IFRS 18 view of FY 2026 is a *pro forma illustration*, not a statutory restatement. Cash flow items marked as assumptions in the model are simulated.
 
 ---
 
@@ -15,17 +15,17 @@ All amounts are Rs. million. FY 2026 figures come from our Excel model (`Saher_D
 - **Profit is unchanged; operating profit is not.** Profit for the year stays at 1,060, but operating profit falls from 1,845 to 1,665 because interest on deposits and T-bills (140) and dividends (40) move to the investing category, where the associate's profit (75) also sits.
 - **EBITDA.** The same formula (operating profit plus depreciation and amortisation) now gives 1,965, not 2,145. The 2,145 can continue only as a management-defined performance measure (MPM) with a reconciliation note.
 - **Covenant.** On 1,965, cover is 4.79x against the 4.0x minimum and headroom is 325, down from 505. We still comply, with a cushion about a third smaller (Section 5.4).
-- **Cash flows.** On my reading of the amended IAS 7, operating cash flow would be about 220 higher, offset in investing and financing. The IAS 7 text is not in our files, so this is indicative (Section 4.5).
+- **Cash flows.** Operating cash flow would be about 220 higher under the amended IAS 7, offset elsewhere; the IAS 7 text is not in our files, so this is indicative (Section 4.5).
 
 ---
 
 ## 2. Why IFRS 18, when it applies, and Pakistan's position
 
-**Purpose.** IFRS 18 sets presentation and disclosure requirements so that financial statements faithfully represent an entity's income and expenses (para 1). It supersedes IAS 1 (para C8). ICAP's Accounting Standards Board describes it as introducing "enhanced performance reporting and disclosure requirements" and notes it was issued in April 2024 (ICAP Annual Report 2025, p. 162). The IASB's Basis for Conclusions is not in the files, so I do not repeat its reasoning.
+**Purpose.** IFRS 18 sets presentation and disclosure requirements so that financial statements faithfully represent an entity's income and expenses (para 1). It supersedes IAS 1 (para C8). ICAP's Accounting Standards Board describes it as introducing "enhanced performance reporting and disclosure requirements" and notes it was issued in April 2024 (ICAP Annual Report 2025, p. 162). The IASB's Basis for Conclusions is not in the files.
 
 **Effective date and transition.** The standard applies to annual periods beginning on or after 1 January 2027, with earlier application permitted (para C1), and retrospectively under IAS 8 (para C2). The comparative year needs a line-by-line reconciliation between restated IFRS 18 amounts and amounts previously presented under IAS 1 (para C3).
 
-**Pakistan.** The ICAP Annual Report 2025 (p. 162) records that the Accounting Standards Board recommended adoption on the IASB's effective date of 1 January 2027, ICAP Council approved this in August 2025, and it was recommended to SECP. SECP then issued S.R.O. 2444(I)/2025 on 12 December 2025. Under it, IAS 1 (as referred to in S.R.O. 633(I)/2014) "shall be replaced" by IFRS 18 for periods beginning on or after 1 January 2027. The S.R.O. also adopts IFRS 19, but only unlisted subsidiaries without public accountability may use it; that does not appear relevant to us.
+**Pakistan.** The ICAP Annual Report 2025 (p. 162) records that the Accounting Standards Board recommended adoption from 1 January 2027, ICAP Council approved this in August 2025, and it was recommended to SECP. SECP then issued S.R.O. 2444(I)/2025 on 12 December 2025. Under it, IAS 1 (as referred to in S.R.O. 633(I)/2014) "shall be replaced" by IFRS 18 for periods beginning on or after 1 January 2027. The S.R.O. also adopts IFRS 19, but only unlisted subsidiaries without public accountability may use it; that does not appear relevant to us.
 
 ---
 
@@ -37,9 +37,6 @@ All amounts are Rs. million. FY 2026 figures come from our Excel model (`Saher_D
 | First IFRS 18 annual statements | Year ending 30 June 2028 |
 | Comparative to restate (para C3) | Year ended 30 June 2027 (FY 2027) |
 | First IFRS 18 interim | Quarter ending 30 September 2027 |
-| Interim comparatives to reconcile (para C5) | Quarters of FY 2027 |
-
-Three points follow.
 
 1. **FY 2027 is already running.** It began on 1 July 2026, so its ledgers should already produce IFRS 18 categories if we want to restate the comparative without a manual rebuild.
 2. **Quarterly reports.** IFRS 18 does not generally apply to IAS 34 condensed interim statements, except paragraphs 41–45 (aggregation, offsetting) and 117–125 (MPMs) (para 5). In the first IFRS 18 year, however, interim statements must show each heading we expect to use and the subtotals in paragraphs 69–74 (para C4).
@@ -53,7 +50,7 @@ Three points follow.
 
 Income and expenses must be classified into five categories (para 47): **operating** (everything not elsewhere, para 52), **investing** (para 53), **financing** (para 59), **income taxes** (para 67) and **discontinued operations** (para 68).
 
-I have assumed Saher, as a distributor, has no "specified main business activity" (investing in assets or financing customers, paras 49–51). Therefore:
+I assume Saher, as a distributor, has no "specified main business activity" (investing in assets or financing customers, paras 49–51), which I could not confirm. Therefore:
 
 - **Investing** covers returns from associates, cash and cash equivalents, and assets that generate a return largely independently of our other resources, such as debt or equity investments (para 53; B46). Dividends and interest on such assets are examples (B47).
 - **Financing** covers interest on liabilities from raising finance only (para 60; B51–B52), plus interest on lease liabilities (B54(c)).
@@ -65,7 +62,7 @@ Paragraph 69 requires three: **operating profit** (para 70), **profit before fin
 
 ### 4.3 Management-defined performance measures
 
-An MPM is a subtotal of income and expenses used in public communications outside the financial statements that conveys management's view of performance (para 117). Investor presentations count (B119). A subtotal used in public communications is presumed to be an MPM, and rebutting that requires supportable evidence (paras 119–120). A subtotal that is the numerator in a ratio can also be an MPM (B117).
+In plain terms, an MPM is a profit-type subtotal that management quotes publicly but that IFRS does not itself define. Formally, it is a subtotal of income and expenses used in public communications outside the financial statements that conveys management's view of performance (para 117). Investor presentations count (B119). A subtotal used in public communications is presumed to be an MPM, and rebutting that requires supportable evidence (paras 119–120). A subtotal that is the numerator in a ratio can also be an MPM (B117).
 
 Paragraph 118 lists subtotals that are **not** MPMs, including:
 
@@ -97,7 +94,7 @@ Our current policy of showing interest paid, interest received and dividends rec
 | Net cash used in financing activities | (670) | (1,065) | (395) |
 | Net change in cash | 40 | 40 | – |
 
-Workings: operating cash flow rises by 395 − 135 − 40 = 220; investing gains 135 + 40 = 175; financing absorbs 395. Starting from operating profit of 1,665, the pre-working-capital figure is unchanged at 2,005 (1,665 + 280 + 20 + 45 + 25 − 30). Working capital, tax paid, capex, disposal proceeds, repayments and opening cash are my simulated assumptions, not company data.
+Workings: operating cash flow rises by 395 − 135 − 40 = 220; investing gains 135 + 40 = 175; financing absorbs 395. Starting from operating profit of 1,665, the pre-working-capital figure is unchanged at 2,005 (1,665 + 280 + 20 + 45 + 25 − 30). Working capital, tax paid, capex, disposal proceeds, repayments and opening cash are my simulated assumptions, and I assumed the 395 interest paid includes lease interest.
 
 ---
 
@@ -141,7 +138,7 @@ Workings: operating cash flow rises by 395 − 135 − 40 = 220; investing gains
 | Taxation | (450) | (450) | – |
 | **Profit for the year** | **1,060** | **1,060** | – |
 
-Step-by-step:
+The key idea is that every item keeps its amount but is re-sorted by what it is. Investment income, interest costs and tax each get their own block, leaving "operating" as the trading business, including scrap sales and the vehicle disposal gain. Step-by-step:
 
 - Operating profit: 1,845 − 140 − 40 = **1,665**. Check: 3,600 − 1,350 − 620 + 130 − 95 = 1,665.
 - Profit before financing and income taxes: 1,665 + 140 + 40 + 75 = **1,920**. Check: 1,510 + 410 = 1,920.
@@ -162,7 +159,7 @@ The paragraph C3 reconciliation for FY 2027 will show these same movements by li
 
 ### 5.4 Term loan covenant (EBITDA ≥ 4 × finance costs)
 
-Finance costs remain 410 (350 + 60), since both lines fall in the financing category.
+Finance costs remain 410 (350 + 60), since both lines fall in the financing category. The only moving part is EBITDA, which loses the 180 of investment income on the operating basis.
 
 | Basis | EBITDA | Cover | Required (4 × 410) | Headroom | EBITDA fall to breach |
 |---|---:|---:|---:|---:|---:|
@@ -188,7 +185,7 @@ The net-of-tax adjustment is 30 − 8.94 = 21.06. The tax effect may be computed
 
 ### 5.6 Investor briefings
 
-Gross profit (3,600) and operating profit before D&A (1,965) are outside the MPM regime (para 118(a)–(b)). The 2,145 EBITDA and adjusted profit after tax (1,038.94) fall inside it. Because paragraphs 117–125 also apply to IAS 34 interims (para 5), our quarterly reports need the same note if they use these measures.
+Gross profit (3,600) and operating profit before D&A (1,965) are outside the MPM regime (para 118(a)–(b)). The 2,145 EBITDA and adjusted profit after tax (1,038.94) fall inside it. Paragraphs 117–125 also apply to IAS 34 interims (para 5), so quarterly reports using these measures need the note.
 
 ---
 
@@ -210,8 +207,8 @@ Gross profit (3,600) and operating profit before D&A (1,965) are outside the MPM
 **Governance**
 
 8. **Plan the first interim** (quarter ending 30 September 2027): headings, subtotals and reconciliations (paras C4–C5), plus MPM disclosure.
-9. **Brief the Audit Committee** on the timeline, EBITDA decision and covenant sensitivity, and dry-run FY 2027 half-year data.
-10. **Document MPM governance:** tax-effect method, a list of public communications using subtotals, and an owner for the MPM note.
+9. **Brief the Audit Committee** on the timeline, EBITDA decision and covenant sensitivity; dry-run FY 2027 half-year data.
+10. **Assign an owner** for the MPM note, tax-effect method and list of public communications.
 
 ---
 
@@ -220,11 +217,8 @@ Gross profit (3,600) and operating profit before D&A (1,965) are outside the MPM
 - **Loan agreement terms:** the wording of "EBITDA", "finance costs", any frozen-GAAP or change-in-accounting clause, and whether the covenant ratio appears in public communications.
 - **Tax rate on vehicle disposal gains,** and the statutory or other rates for the tax effect of the interest and dividend reconciling items. I used the 29.80% effective rate from our model as an approximation.
 - **IAS 7 amendments:** their text is not in the supplied IFRS 18 PDF. Section 4.5 reflects my understanding and is indicative only.
-- **IASB's rationale:** the Basis for Conclusions is not in the files; I used only the objective and ICAP's description.
 - **WPPF/WWF classification:** I treated the 70 as operating. If any part is an income tax under IAS 12 (not in the files), it would move to the income taxes category (para 67) and operating profit would change.
-- **Specified main business activity:** I assumed Saher has none (paras 49–51).
 - **Nature-of-expense split:** the allocation of depreciation (280), amortisation (20), employee benefits (1,150) and write-downs (45) across function lines is not given, so the para 83(b) note cannot be prepared. Whether 280 includes right-of-use depreciation is also unclear.
 - **Listing status and early adoption:** the S.R.O. is silent on early adoption, and Saher's listing status is not in the files.
-- **Public communications:** I assumed EBITDA and adjusted profit after tax are the only subtotals used; I have not seen the investor briefings or quarterly reports.
-- **Simulated figures:** FY 2026 is a simulation, and the cash flow assumptions (working capital, tax paid 420, capex, disposal proceeds 85, repayments, opening cash 350) are mine. A second workbook in the `material` folder (`Saher_Financial_Statements_IAS1_FY2026.xlsx`) uses different cash flow assumptions and was not used.
-- **Interest paid:** I assumed the 395 includes lease interest.
+- **Public communications:** I assumed EBITDA and adjusted profit after tax are the only subtotals used; I have not seen the briefings or quarterly reports.
+- **Simulated figures:** FY 2026 is a simulation, and the cash flow assumptions (working capital, tax paid 420, capex, disposal proceeds 85, repayments, opening cash 350) are mine.
