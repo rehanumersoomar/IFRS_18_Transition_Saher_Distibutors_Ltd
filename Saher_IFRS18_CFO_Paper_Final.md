@@ -94,7 +94,7 @@ ICAP FAQs 8.1–8.2 agree. Our policy of showing interest and dividends in opera
 |Net cash used in financing activities|(670)|(1,065)|(395)|
 |Net change in cash|40|40|–|
 
-Workings: operating rises by 395 − 135 − 40 = 220; investing gains 135 + 40 = 175; financing absorbs 395. From operating profit of 1,665, the pre-working-capital figure stays 2,005 (1,665 + 280 + 20 + 45 + 25 − 30), deducting the 30 vehicle gain because its cash is investing (para 18(b)(iii); ICAP FAQ 8.3); tax paid stays in operating (paras 35–36).
+Workings: operating rises by 395 − 135 − 40 = 220; investing gains 135 + 40 = 175; financing absorbs 395. From operating profit of 1,665, the pre-working-capital figure stays 2,005 (1,665 + 280 + 20 + 45 + 25 − 30), deducting the 30 vehicle gain because its cash is investing (para 18(b)(iii); ICAP FAQ 8.3); tax paid stays in operating unless specifically identified with investing or financing (paras 35–36); the model has none.
 
 ---
 

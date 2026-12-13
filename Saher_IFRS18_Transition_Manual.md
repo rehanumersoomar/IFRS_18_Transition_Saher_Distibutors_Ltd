@@ -40,7 +40,7 @@ IFRS 18 applies to annual periods beginning on or after 1 Jan 2027 (para C1; S.R
 |---|---|---|---|
 |1|Document the main-business-activity assessment, map every ledger account to the Section 3 categories, agree both with auditors, and confirm our listing status|Financial Reporting|31 Jan 2027|
 |2|Review the loan agreement's EBITDA (earnings before interest, tax, depreciation and amortisation) and finance cost definitions and any accounting-change clause. If EBITDA follows IFRS 18 operating profit, seek lender confirmation or amendment (ICAP FAQ 2.5, 9.1(h)). Do not assume the covenant changes: read the actual wording and ask the lender how it reads it|CFO, Treasury, Legal|31 Mar 2027|
-|3|List every subtotal in public communications; adopt operating profit before D&A (depreciation and amortisation) of 1,965 as the reported measure; keep 2,145 only as a disclosed MPM (management-defined performance measure) with a bridge|Financial Reporting, Investor Relations|31 Mar 2027|
+|3|List every subtotal in public communications, including the directors' report; adopt operating profit before D&A (depreciation and amortisation) of 1,965 as the reported measure; keep 2,145 only as a disclosed MPM (management-defined performance measure) with a bridge|Financial Reporting, Investor Relations|31 Mar 2027|
 |4|Split the 450 tax charge between income tax and levies|Tax|31 Mar 2027|
 |5|Capture depreciation, amortisation, benefits and write-downs by function line|Financial Reporting, IT (information technology)|31 Mar 2027|
 |6|Prepare restated IFRS 18 profit or loss and draft para C3 reconciliation each quarter of FY 2027, including the closed quarter to 30 Sep 2026|Financial Reporting|Quarterly in FY 2027|
@@ -50,7 +50,7 @@ IFRS 18 applies to annual periods beginning on or after 1 Jan 2027 (para C1; S.R
 
 Issue dates for the FY 2027 accounts, first interim and FY 2028 accounts are not in our files.
 
-**Timing note.** The quarter to 30 Sep 2026 has closed. The first IFRS 18 interim needs it restated as its comparative (para C5). Action 6 now covers it, in the paper and here.
+**Timing note.** The closed quarter to 30 Sep 2026 must be restated for the first interim (para C5). Action 6 covers it.
 
 ---
 
@@ -104,11 +104,11 @@ IFRS 18 has five categories (para 47): operating, investing, financing, income t
 
 **Step 1. Take the IAS 1 figures.** Use the final FY 2027 trial balance. For FY 2026, IAS 1 operating profit is 1,845 and other income is 310.
 
-**Step 2. Map each account.** Use Section 3. Record the category and paragraph.
+**Step 2. Map each account** using Section 3, recording the category and paragraph.
 
 **Step 3. Re-sort other income.** The 310 splits into scrap 100 and vehicle gain 30 (operating, 130) and deposit profit 140 and dividends 40 (investing, 180). Only the sorting changes.
 
-**Step 4. Rebuild the subtotals.** Three are required: operating profit (para 70), profit before financing and income taxes (para 71) and profit (para 72) (para 69).
+**Step 4. Rebuild the three required subtotals (para 69):** operating profit (para 70), profit before financing and income taxes (para 71) and profit (para 72).
 
 - Operating profit: 1,845 − 140 − 40 = **1,665**. Check: 3,600 − 1,350 − 620 + 130 − 95 = 1,665.
 - Profit before financing and income taxes: 1,665 + 140 + 40 + 75 = **1,920**. Check: 1,510 + 410 = 1,920.
@@ -140,13 +140,13 @@ IFRS 18 has five categories (para 47): operating, investing, financing, income t
 
 **New subtotal, not a reclassification.** Profit before financing and income taxes (para 71) did not exist under IAS 1, so it has no IAS 1 amount and no reclassification amount. It is calculated (1,665 + 140 + 40 + 75 = 1,920) and shown in the IFRS 18 column only. The reclassification column shows only amounts moved between existing lines.
 
-**Profit before taxation is presented as an additional subtotal** (decision confirmed 13 Dec 2026), as in the paper. Para 24 requires it to (a) use amounts recognised and measured under IFRS Accounting Standards, (b) fit the required structure, (c) be consistent from period to period, and (d) be no more prominent than the required subtotals. Record its useful-summary purpose in the mapping file. The associate (75) sat below operating profit in IAS 1, so it causes no reclassification.
+**Profit before taxation is presented as an additional subtotal** (decision confirmed 13 Dec 2026), as in the paper. Para 24 requires it to (a) use amounts recognised and measured under IFRS Accounting Standards, (b) fit the required structure, (c) be consistent from period to period, and (d) be no more prominent than the required subtotals. Record its useful-summary purpose in the mapping file.
 
 **Step 7. Cross-check.** Profit must equal the IAS 1 figure, and the fall in operating profit must equal the amount moved to investing (180). If either fails, find the error.
 
 **Step 8. Sign-off.** The mapping owner signs, the CFO approves, and the auditors review before FY 2028 statements are finalised.
 
-**Companies Act, 2017 formats.** ICAP draft FAQ 1.10 (guidance only) says Schedule disclosures continue alongside IFRS 18 and prevail if they differ. The S.R.O. does not say this, and the Act and Schedule are not in our files (open). Check them and SECP instruments before finalising line labels.
+**Companies Act, 2017 formats.** ICAP draft FAQ 1.10 (guidance only) says Schedule disclosures continue alongside IFRS 18 and prevail if they differ. The S.R.O. does not say this, and the Act and Schedule are not in our files (open); check them before finalising line labels.
 
 ---
 
@@ -158,7 +158,7 @@ IFRS 18 has five categories (para 47): operating, investing, financing, income t
 
 Public communications include management commentary, press releases and investor presentations, but not oral communications, their transcripts or social media posts (B119).
 
-**Investor presentations need judgement.** Not every investor presentation is public. In its Jun 2026 tentative agenda decision (explanatory, not IFRS text), the IFRS Interpretations Committee (IFRIC) found that presentations to a few identifiable investors, under confidentiality and not redistributed, are not public communications, and that judgement is needed (IFRIC Update, Jun 2026). The Committee decided to finalise it in Nov 2026 and the IASB (International Accounting Standards Board) review was due in Dec 2026, so confirm the final status. ICAP FAQs 6.1 and 6.12 (draft, guidance only) agree, add that published slides or investor packs are public, and say listing status does not matter. For Saher, who receives each presentation, on what terms, and whether it is published are not in our files (open). Record these facts for each document.
+**Investor presentations need judgement.** Not every investor presentation is public. In its Jun 2026 tentative agenda decision (explanatory, not IFRS text), the IFRS Interpretations Committee (IFRIC) found that presentations to a few identifiable investors, under confidentiality and not redistributed, are not public communications, and that judgement is needed (IFRIC Update, Jun 2026). The Committee concluded its discussion at its 24–25 Nov 2026 meeting (IFRIC Update, Nov 2026). The IASB (International Accounting Standards Board) is asked whether it objects (IASB agenda paper 12A, Dec 2026); the outcome is not confirmed. If it does not object, the decision is published in an addendum to the IFRIC Update, which gives no date. It is not yet final. ICAP FAQs 6.1 and 6.12 (draft, guidance) agree, add that published slides or investor packs are public, and say listing status is irrelevant. For Saher, recipients, terms and publication of each presentation are not in our files (open); record them.
 
 |Measure|Rs. m|MPM?|
 |---|---:|---|
@@ -171,14 +171,14 @@ Public communications include management commentary, press releases and investor
 
 **Step 3. Reconcile EBITDA (2,145).**
 
-|Rs. million|Amount|Tax effect at 29.80%|
+|Rs. million|Amount|Tax effect (disclosed)|
 |---|---:|---:|
 |Operating profit before D&A (para 118(b))|1,965||
 |Add: profit on deposits and T-bills|140|41.7|
 |Add: dividend income|40|11.9|
 |**EBITDA**|**2,145**||
 
-Tax effects are 140 × 0.2980 = 41.7 and 40 × 0.2980 = 11.9, using our effective rate (450 ÷ 1,510). They are illustrative, as rates on interest and dividends are not in our files (open). The workbook assumes no non-controlling interests (Profit or Loss tab note), so that effect is nil; ownership records are not in our files (open).
+The tax effect (para 123(d)) is the tax on each reconciling item, shown as a positive disclosure amount, not added to or deducted from 2,145. It is 140 × 0.2980 = 41.7 and 40 × 0.2980 = 11.9 at our effective rate (450 ÷ 1,510). It is illustrative; actual rates are not in our files (open). The workbook assumes no non-controlling interests, so that effect is nil (open: ownership records).
 
 **Step 4. Reconcile adjusted profit after tax (1,038.94).** This MPM adjusts a required total, profit (para 72).
 
@@ -215,7 +215,7 @@ The workbook has no impairment figure. Management confirms impairment is nil (13
 
 **Step 4. Check line items outside operating (para 83(b)(ii)).** For each of the five totals, ask whether any investing line (deposits, dividends, associate) or financing line (loan and lease interest) includes part of it. This is not in our files (open). Record the conclusion even if the list is nil.
 
-**Step 5. Capture the data.** Action 5 sets up capture by function line (ICAP FAQ 9.1(c), guidance). Until then the note cannot be completed.
+**Step 5. Capture the data.** Action 5 sets up capture by function line (ICAP FAQ 9.1(c), guidance); until then the note cannot be completed.
 
 **Step 6. Write the nature descriptions.** One short description for each function line (para 82(b)).
 
@@ -253,13 +253,13 @@ IFRS 18's general requirements also apply to the cash flow statement (para 3), a
 |Net cash used in financing activities|(670)|(1,065)|(395)|
 |Net change in cash|40|40|–|
 
-Operating rises by 395 − 135 − 40 = 220. Investing gains 135 + 40 = 175. Financing absorbs 395. These cash flow assumptions are simulated (open); replace them with actual figures.
+Operating rises by 395 − 135 − 40 = 220; investing gains 135 + 40 = 175; financing absorbs 395. These cash flow assumptions are simulated (open); replace them with actual figures.
 
 ---
 
 ## 7. Quarterly reports
 
-Saher reports quarterly under IAS 34 (Interim Financial Reporting) (workbook, Inputs tab). IFRS 18 applies to interims only through paras 41–45 and 117–125 (para 5) and the transition rules below.
+Saher reports quarterly under IAS 34 (Interim Financial Reporting) (workbook). IFRS 18 applies to interims only through paras 41–45 and 117–125 (para 5) and the transition rules below.
 
 ### 7.1 IFRS 18 requirements (mandatory)
 
@@ -272,16 +272,16 @@ Saher reports quarterly under IAS 34 (Interim Financial Reporting) (workbook, In
 3. **MPM note.** If an interim report uses an MPM in public communications, the MPM note applies (para 5; Section 5.1).
 4. **Cash flows.** The amended IAS 7 applies when IFRS 18 applies (IAS 7 para 64). Comparatives are restated because IFRS 18 applies retrospectively (para C2; ICAP FAQ 1.7, guidance).
 
-**Not mandatory:** reconciliations for the current period or earlier comparative periods are permitted, not required (para C6).
+**Not mandatory:** current-period or earlier comparative reconciliations are permitted only (para C6).
 
 ### 7.2 What this means for Saher's periods
 
 - **Quarter to 30 Sep 2027.** The comparative is the closed quarter to 30 Sep 2026, which must be restated.
-- **Later periods.** For six months to 31 Dec 2027 the comparative is the six months to 31 Dec 2026. If the current quarter is also presented separately, the matching comparative quarter is reconciled too (ICAP FAQ 1.8, guidance). Whether we present both is open (Section 8, item 10).
+- **Later periods.** For six months to 31 Dec 2027 the comparative is the six months to 31 Dec 2026; if the current quarter is also presented, its comparative quarter is reconciled too (ICAP FAQ 1.8, guidance). Whether we present both is open (item 10).
 
 ### 7.3 Recommended internal readiness routine (my proposal, not an IFRS requirement)
 
-Run this each quarter of FY 2027 and FY 2028. It supports the items above and action 9.
+Run this each quarter of FY 2027 and FY 2028.
 
 |Step|Task|Owner (proposal)|
 |---|---|---|
@@ -303,14 +303,14 @@ Items 1–9 are the paper's unverified points. Items 10–13 are added by this m
 3. **Customer financing and the 395.** That Saher does not finance customers as a main business activity, and that the 395 interest paid includes the 60 lease interest. Both are assumed.
 4. **Standards text not in our files.** The IASB Basis for Conclusions, and the IAS 8 text for paras 30 and 31. Action 7 relies on ICAP FAQ 9.1.
 5. **Nature-of-expense split.** How depreciation, amortisation, employee benefits and write-downs split by function line, and whether any line item outside operating includes part of them (para 83(b)(ii)).
-6. **Listing status.** Whether Saher is listed. This decides whether IFRS 19 (Subsidiaries without Public Accountability: Disclosures) could apply (S.R.O. 2444(I)/2025).
+6. **Listing status and IFRS 19.** Whether Saher is listed, is a subsidiary, and has a parent publishing IFRS-compliant consolidated statements. IFRS 19 (Subsidiaries without Public Accountability: Disclosures) needs all conditions (para 7); the S.R.O. adds unlisted status.
 7. **Public communications.** Which subtotals Saher really uses. We assumed EBITDA and adjusted profit after tax only. Who receives each investor presentation, and on what terms, is also open (Section 5.1).
 8. **Draft guidance.** The ICAP FAQs are a non-authoritative draft; FAQ 1.6 is ICAP's understanding, not S.R.O. text.
 9. **Simulated figures.** All FY 2026 and cash flow figures are simulated.
 10. **Interim presentation.** Whether we present the current quarter separately as well as the cumulative period (Section 7.2). Not decided. Decision owner (proposal): CFO, advised by Financial Reporting, by 30 Jun 2027 (with action 8).
 11. **Non-controlling interests.** The workbook assumes none. Needed: ownership and consolidation records. Owner (proposal): Financial Reporting, by 31 Jan 2027.
 12. **Companies Act, 2017 basis.** The statement that Schedule disclosures prevail rests on draft ICAP FAQ 1.10. Needed: the Act, its Schedule and SECP instruments. Owner (proposal): Legal, by 31 Mar 2027.
-13. **IFRS Interpretations Committee decision.** Final status of the Jun 2026 decision on public communications (Section 5.1). Needed: the final IFRS Foundation publication. Owner (proposal): Financial Reporting.
+13. **IFRIC decision on public communications.** The IASB outcome and the addendum to the IFRIC Update (Section 5.1). Owner (proposal): Financial Reporting.
 
 ---
 
@@ -322,7 +322,7 @@ Tick each box and record the date and name.
 
 - [ ] Main-business-activity assessment written and filed
 - [ ] Every ledger account mapped to a category, with paragraph, and agreed with the auditors
-- [ ] Listing status and non-controlling interests confirmed
+- [ ] IFRS 19 test done (subsidiary; no public accountability; parent's public IFRS consolidated statements); listing status and non-controlling interests confirmed
 
 **Analysis (by 31 Mar 2027)**
 
@@ -341,7 +341,7 @@ Tick each box and record the date and name.
 **Before 1 Jul 2027**
 
 - [ ] Cash flow and first-interim templates rebuilt
-- [ ] Decision on separate current-quarter presentation recorded (open item 10)
+- [ ] Current-quarter presentation decision recorded (open item 10)
 - [ ] Controls over mapping and MPMs designed and tested
 - [ ] FY 2027 comparative restated and reconciled line by line (para C3)
 
@@ -369,20 +369,20 @@ Tick each box and record the date and name.
 |Financing|Category for interest on finance-raising liabilities and lease interest (para 59)|
 |FY|Financial year; FY 2028 ends 30 Jun 2028|
 |Headroom|EBITDA above 4 × finance costs (1,640)|
-|IFRS 19|Reduced-disclosure standard open only to unlisted subsidiaries without public accountability, not to all unlisted companies (S.R.O. 2444(I)/2025). Whether Saher qualifies is open|
+|IFRS 19|Reduced-disclosure standard. Needs a subsidiary with no public accountability (paras 11–12) whose ultimate or intermediate parent publishes IFRS-compliant consolidated statements (para 7). In Pakistan only unlisted subsidiaries qualify (S.R.O. 2444(I)/2025). Whether Saher qualifies is open|
 |Income taxes|Category for income tax (para 67)|
 |Investing|Category for returns on cash, associates and similar assets (para 53)|
 |Management-defined performance measure (MPM)|Subtotal used in public communications that conveys management's view of performance (para 117)|
 |Operating|Residual category (para 52)|
 |Operating profit|Required subtotal (para 70); 1,665 for FY 2026|
 |Operating profit before D&A|1,965; a listed non-MPM subtotal (para 118(b))|
-|Para C3 reconciliation|Line-by-line bridge from restated to IAS 1 amounts for the comparative year|
+|Para C3 reconciliation|Line-by-line bridge from restated to IAS 1 comparative amounts|
 |Profit before financing and income taxes|Operating plus investing (para 71); 1,920|
 |Public communications|Management commentary, press releases, investor presentations (B119)|
-|Reclassification|Moving an existing IAS 1 amount to another IFRS 18 line or category, such as deposit profit 140 to investing. A new subtotal is not one|
+|Reclassification|Moving an existing IAS 1 amount to another IFRS 18 line or category, such as deposit profit 140 to investing; not a new subtotal|
 |Restatement|Presenting the comparative year again under IFRS 18, applied retrospectively (para C2)|
 |Specified main business activity|Investing in assets or financing customers as a main activity (paras 49–51)|
 
 ---
 
-**Sources.** IFRS 18 (paras as cited; Appendix C from p. A1072); IAS 7 as amended (paras 18, 33A, 34A, 34B, 35–36, 64; pp. A1176, A1179); S.R.O. 2444(I)/2025 dated 12 Dec 2025; ICAP Annual Report 2025, pp. 162–163; ICAP draft FAQs (guidance only). Outside the project files, checked on the IFRS Foundation website on 13 Dec 2026: IFRIC Update, Jun 2026 (explanatory, not IFRS text); IASB agenda paper 12A, Dec 2026 (finalisation of agenda decisions).
+**Sources.** IFRS 18 (paras as cited; Appendix C from p. A1072); IAS 7 as amended (paras 18, 33A, 34A, 34B, 35–36, 64; pp. A1176, A1179); S.R.O. 2444(I)/2025 dated 12 Dec 2025; ICAP Annual Report 2025, pp. 162–163; ICAP draft FAQs (guidance only). Outside the project files, checked on the IFRS Foundation website on 13 Dec 2026: IFRIC Update, Jun 2026 (tentative decision) and Nov 2026 (Committee concluded; IASB next); IASB agenda paper 12A, Dec 2026 (IASB stage); IFRS 19 para 7 (IFRS Foundation standard text).
