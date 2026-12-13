@@ -9,7 +9,7 @@
 
 ## 1. Purpose and how to use this manual
 
-This manual tells the finance team, step by step, how to move Saher from IAS (International Accounting Standard) 1 to IFRS (International Financial Reporting Standard) 18. It follows the CFO (Chief Financial Officer) paper `Saher_IFRS18_CFO_Paper.md` (the paper). Figures, terms and paragraph references are the same. If the manual and the paper ever disagree, the paper is right unless we find an error, and then we fix both.
+This manual tells the finance team, step by step, how to move Saher from IAS (International Accounting Standard) 1 to IFRS (International Financial Reporting Standard) 18. It follows the CFO (Chief Financial Officer) paper `Saher_IFRS18_CFO_Paper_Final.md` (the paper). Figures, terms and paragraph references are the same. If the manual and the paper ever disagree, the paper is right unless we find an error, and then we fix both.
 
 **Authorities.** The main authorities are the IFRS 18 text, IAS 7 as amended, and S.R.O. (Statutory Notification) 2444(I)/2025 of SECP (Securities and Exchange Commission of Pakistan). The ICAP (Institute of Chartered Accountants of Pakistan) Annual Report 2025 records Pakistan's adoption steps. The ICAEW (Institute of Chartered Accountants in England and Wales) factsheet and the ICAP draft FAQs (frequently asked questions, Dec 2026) are **guidance only**. The FAQs are a draft and not authoritative.
 
@@ -43,14 +43,14 @@ IFRS 18 applies to annual periods beginning on or after 1 Jan 2027 (para C1; S.R
 |3|List every subtotal in public communications; adopt operating profit before D&A (depreciation and amortisation) of 1,965 as the reported measure; keep 2,145 only as a disclosed MPM (management-defined performance measure) with a bridge|Financial Reporting, Investor Relations|31 Mar 2027|
 |4|Split the 450 tax charge between income tax and levies|Tax|31 Mar 2027|
 |5|Capture depreciation, amortisation, benefits and write-downs by function line|Financial Reporting, IT (information technology)|31 Mar 2027|
-|6|Prepare restated IFRS 18 profit or loss and a draft para C3 reconciliation each quarter of FY 2027|Financial Reporting|Quarterly in FY 2027|
+|6|Prepare restated IFRS 18 profit or loss and draft para C3 reconciliation each quarter of FY 2027, including the closed quarter to 30 Sep 2026|Financial Reporting|Quarterly in FY 2027|
 |7|Disclose the expected IFRS 18 impact in the FY 2027 annual statements (IAS 8 (Accounting Policies, Changes in Accounting Estimates and Errors) paras 30–31, as ICAP FAQ 9.1 describes)|CFO, Financial Reporting|With FY 2027 accounts|
 |8|Redesign cash flow and first-interim templates|Financial Reporting|30 Jun 2027|
 |9|Design controls over mapping and MPMs; brief the Audit Committee on timeline, EBITDA and covenant|CFO|Next meeting; controls by 30 Jun 2027|
 
 Issue dates for the FY 2027 accounts, the first interim and the FY 2028 accounts are not in our files.
 
-**Timing note.** The quarter to 30 Sep 2026 has already closed. The first IFRS 18 interim (quarter to 30 Sep 2027) needs that quarter restated as its comparative (para C5), so action 6 must also cover it.
+**Timing note.** The quarter to 30 Sep 2026 has already closed. The first IFRS 18 interim (quarter to 30 Sep 2027) needs that quarter restated as its comparative (para C5). The final CFO paper now says so in action 6.
 
 ---
 
@@ -138,7 +138,7 @@ IFRS 18 has five categories (para 47): operating, investing, financing, income t
 |Taxation|(450)|–|(450)|
 |**Profit for the year**|**1,060**|–|**1,060**|
 
-Profit before taxation is shown for comparison only, as in the paper. Extra subtotals need a useful-summary purpose (para 24). In IAS 1 the associate (75) sat below operating profit, so it has no reclassification effect on any subtotal.
+**Profit before taxation is presented as an additional subtotal** (decision confirmed by the manager accounting, 13 Dec 2026), as in the paper. Para 24 sets four tests: it must (a) use amounts recognised and measured under IFRS Accounting Standards, (b) fit the required statement structure, (c) be consistent from period to period, and (d) be shown no more prominently than the required subtotals. Record the useful-summary purpose in the mapping file. In IAS 1 the associate (75) sat below operating profit, so it has no reclassification effect on any subtotal.
 
 **Step 7. Cross-check.** Profit must equal the IAS 1 figure. Total reclassification inside operating profit must equal the movement to investing (180). If either fails, stop and find the error.
 
@@ -203,17 +203,17 @@ Saher presents expenses by function (workbook, Inputs tab). So we must show cost
 
 **Step 2. Place what the workbook states.** The workbook says the 45 write-downs sit within cost of sales, vehicle depreciation sits in distribution costs, and software amortisation sits in administrative expenses. Amounts for the last two are not given.
 
-**Step 3. Fill the note layout.** Blank cells are open, not nil:
+**Step 3. Fill the note layout.** Cells marked open are not yet known:
 
 |Rs. million|Cost of sales|Distribution costs|Administrative expenses|Total|
 |---|---:|---:|---:|---:|
 |Depreciation|open|open (includes vehicles)|open|280|
 |Amortisation|open|open|open (includes software)|20|
 |Employee benefits|open|open|open|1,150|
-|Impairment losses and reversals|open|open|open|open|
+|Impairment losses and reversals|–|–|–|–|
 |Inventory write-downs|45|–|–|45|
 
-The workbook has no impairment figure, so the para 83(a)(iv) line is open. The function lines themselves are 14,400, 1,350 and 620, adding to 16,370.
+The workbook has no impairment figure. Management confirms impairment losses and reversals are nil (13 Dec 2026), so the para 83(a)(iv) line shows nil. Re-confirm for FY 2027. The function lines themselves are 14,400, 1,350 and 620, adding to 16,370.
 
 **Step 4. Capture the data.** Action 5 sets up the monthly capture by function line (ICAP FAQ 9.1(c), guidance). Until then, the note cannot be completed.
 
@@ -294,7 +294,7 @@ These are the same unverified points as in the paper. The manual carries them as
 2. **Tax.** Statutory rates on vehicle gains, interest and dividends (we use 29.80% as an illustration), and whether the 450 includes levies outside IAS 12 (ICAP FAQ 4.1).
 3. **Customer financing and the 395.** That Saher does not finance customers as a main business activity, and that the 395 interest paid includes the 60 lease interest. Both are assumed.
 4. **Standards text not in our files.** The IASB (International Accounting Standards Board) Basis for Conclusions, and the IAS 8 text for paras 30 and 31. Action 7 relies on ICAP FAQ 9.1.
-5. **Nature-of-expense split.** How depreciation, amortisation, employee benefits and write-downs split by function line, and any impairment amount.
+5. **Nature-of-expense split.** How depreciation, amortisation, employee benefits and write-downs split by function line.
 6. **Listing status.** Whether Saher is listed. This decides whether IFRS 19 (Subsidiaries without Public Accountability: Disclosures) could apply (S.R.O. 2444(I)/2025).
 7. **Public communications.** Which subtotals Saher really uses. We assumed EBITDA and adjusted profit after tax only.
 8. **Draft guidance.** The ICAP FAQs are a draft and not authoritative. FAQ 1.6 is ICAP's understanding, not S.R.O. text.
@@ -325,7 +325,7 @@ Tick each box when done and record the date and name.
 
 - [ ] Restated IFRS 18 profit or loss prepared each quarter
 - [ ] Draft para C3 reconciliation prepared each quarter
-- [ ] Quarter to 30 Sep 2026 restated for the first interim comparative
+- [ ] Closed quarter to 30 Sep 2026 restated for the first interim comparative (action 6 now covers it)
 - [ ] Expected IFRS 18 impact disclosed in FY 2027 statements (IAS 8 paras 30–31)
 - [ ] Audit Committee briefed on timeline, EBITDA and covenant
 
