@@ -183,7 +183,7 @@ The net-of-tax adjustment is 30 − 8.94 = 21.06. The tax effect may use the sta
 
 ### 5.6 Investor briefings
 
-Gross profit (3,600) and operating profit before D&A (1,965) are outside the MPM regime (para 118(a)–(b)); EBITDA of 2,145 and adjusted profit after tax (1,038.94) are inside it. Public communications include management commentary, press releases and investor presentations but exclude oral communications and social media posts (B119); interims are covered too (para 5). So written briefings trigger the note, not calls. Distribution matters: per ICAP FAQ 6.12, a measure used only internally, or only in presentations shared confidentially with a few identifiable investors, is not an MPM; judgement is needed. Published slides or investor packs are public communications (ICAP FAQ 6.3). Listing status does not matter (ICAP FAQ 6.12).
+Gross profit (3,600) and operating profit before D&A (1,965) are outside the MPM regime (para 118(a)–(b)); EBITDA of 2,145 and adjusted profit after tax (1,038.94) are inside it. Public communications include management commentary, press releases and investor presentations but exclude oral communications and social media posts (B119); interims are covered too (para 5). So written briefings trigger the note, not calls. Distribution matters: per ICAP FAQ 6.12, a measure used only internally, or only in presentations shared confidentially with a few identifiable investors, is not an MPM; judgement is needed. Published slides or investor packs are public communications (ICAP FAQ 6.1). Listing status does not matter (ICAP FAQ 6.12).
 
 ---
 
