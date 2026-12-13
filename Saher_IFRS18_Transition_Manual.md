@@ -3,17 +3,17 @@
 **For:** Saher Distributors Limited finance team
 **From:** Manager Accounting
 **Date:** 13 Dec 2026
-**Status:** Draft for review. Not yet converted to .docx.
+**Status:** Approved.
 
 ---
 
 ## 1. Purpose and how to use this manual
 
-This manual shows the finance team, step by step, how to move Saher from IAS (International Accounting Standard) 1 to IFRS (International Financial Reporting Standard) 18. It follows the CFO (Chief Financial Officer) paper `Saher_IFRS18_CFO_Paper_Final.md` (the paper). Figures, terms and paragraph references are the same. If the manual and the paper ever disagree, the paper is right unless we find an error, and then we fix both.
+This manual shows the finance team, step by step, how to move Saher from IAS 1 to IFRS 18. It follows the CFO paper `Saher_IFRS18_CFO_Paper_Final.md` (the paper). Figures, terms and paragraph references are the same. If the manual and the paper ever disagree, the paper is right unless we find an error, and then we fix both.
 
-**Authorities.** The main authorities are the IFRS 18 text, IAS 7 as amended, and S.R.O. (Statutory Notification) 2444(I)/2025 of SECP (Securities and Exchange Commission of Pakistan). The ICAP (Institute of Chartered Accountants of Pakistan) Annual Report 2025 records Pakistan's adoption steps (pp. 162–163). The ICAEW (Institute of Chartered Accountants in England and Wales) factsheet and the ICAP draft FAQs (frequently asked questions, Dec 2026) are **guidance only**.
+**Authorities.** The main authorities are the IFRS 18 text, IAS 7 as amended, and S.R.O. 2444(I)/2025 of SECP. The ICAP Annual Report 2025 records Pakistan's adoption steps (pp. 162–163). The ICAEW factsheet and the ICAP draft FAQs (Dec 2026) are **guidance only**.
 
-**Amounts.** All amounts are Rs. (rupees) million. FY (financial year) 2026 figures come from our Excel model `Saher_Distributors_FS_FY2026_IAS1_IAS7.xlsx`. They are simulated, and so are the model's cash flow assumptions.
+**Amounts.** All amounts are Rs. million. FY 2026 figures come from our Excel model `Saher_Distributors_FS_FY2026_IAS1_IAS7.xlsx`. They are simulated, and so are the model's cash flow assumptions.
 
 **Worked example.** FY 2027 figures do not exist yet (the year ends on 30 Jun 2027). Every worked step uses FY 2026 as a stand-in for the FY 2027 comparative. When FY 2027 closes, repeat each step with real figures.
 
@@ -39,12 +39,12 @@ IFRS 18 applies to annual periods beginning on or after 1 Jan 2027 (para C1; S.R
 |#|Action|Owner|Target|
 |---|---|---|---|
 |1|Document the main-business-activity assessment, map every ledger account to the Section 3 categories, agree both with auditors, and confirm our listing status|Financial Reporting|31 Jan 2027|
-|2|Review the loan agreement's EBITDA (earnings before interest, tax, depreciation and amortisation) and finance cost definitions and any accounting-change clause. If EBITDA follows IFRS 18 operating profit, seek lender confirmation or amendment (ICAP FAQ 2.5, 9.1(h)). Do not assume the covenant changes: read the actual wording and ask the lender how it reads it|CFO, Treasury, Legal|31 Mar 2027|
-|3|List every subtotal in public communications, including the directors' report; adopt operating profit before D&A (depreciation and amortisation) of 1,965 as the reported measure; keep 2,145 only as a disclosed MPM (management-defined performance measure) with a bridge|Financial Reporting, Investor Relations|31 Mar 2027|
+|2|Review the loan agreement's EBITDA and finance cost definitions and any accounting-change clause. If EBITDA follows IFRS 18 operating profit, seek lender confirmation or amendment (ICAP FAQ 2.5, 9.1(h)). Do not assume the covenant changes: read the actual wording and ask the lender how it reads it|CFO, Treasury, Legal|31 Mar 2027|
+|3|List every subtotal in public communications, including the directors' report; adopt operating profit before D&A of 1,965 as the reported measure; keep 2,145 only as a disclosed MPM (management-defined performance measure) with a bridge|Financial Reporting, Investor Relations|31 Mar 2027|
 |4|Split the 450 tax charge between income tax and levies|Tax|31 Mar 2027|
-|5|Capture depreciation, amortisation, benefits and write-downs by function line|Financial Reporting, IT (information technology)|31 Mar 2027|
+|5|Capture depreciation, amortisation, benefits and write-downs by function line|Financial Reporting, IT|31 Mar 2027|
 |6|Prepare restated IFRS 18 profit or loss and draft para C3 reconciliation each quarter of FY 2027, including the closed quarter to 30 Sep 2026|Financial Reporting|Quarterly in FY 2027|
-|7|Disclose the expected IFRS 18 impact in the FY 2027 annual statements (IAS 8 (Accounting Policies, Changes in Accounting Estimates and Errors) paras 30–31, as ICAP FAQ 9.1 describes)|CFO, Financial Reporting|With FY 2027 accounts|
+|7|Disclose the expected IFRS 18 impact in the FY 2027 annual statements (IAS 8 paras 30–31, as ICAP FAQ 9.1 describes)|CFO, Financial Reporting|With FY 2027 accounts|
 |8|Redesign cash flow and first-interim templates|Financial Reporting|30 Jun 2027|
 |9|Design controls over mapping and MPMs; brief the Audit Committee on timeline, EBITDA and covenant|CFO|Next meeting; controls by 30 Jun 2027|
 
@@ -70,7 +70,7 @@ IFRS 18 has five categories (para 47): operating, investing, financing, income t
 |Gain on disposal of delivery vehicles|30|Operating|Paras B48(a), B49(e)|
 |WPPF (Workers' Profit Participation Fund) and WWF (Workers' Welfare Fund)|(70)|Operating|Para 52; ICAP FAQ 2.4|
 |Exchange loss on foreign supplier payable|(25)|Operating|Paras B53(a), B65|
-|Profit on bank deposits and T-bills (Treasury bills)|140|Investing|Paras 53(b)–(c), B46; ICAP FAQs 3.4–3.5|
+|Profit on bank deposits and T-bills|140|Investing|Paras 53(b)–(c), B46; ICAP FAQs 3.4–3.5|
 |Dividends from listed shares|40|Investing|Para 53(c), B47(b)|
 |Share of profit of associate|75|Investing|Para 53(a)|
 |Interest on running finance and term loan|(350)|Financing|Para 60; B51(a)|
@@ -83,14 +83,14 @@ IFRS 18 has five categories (para 47): operating, investing, financing, income t
 
 **How to use the table.** The last four rows are not separate lines in the statement. They are amounts inside the function lines that we disclose in one note (Section 5.2).
 
-**Note on taxation.** ICAP FAQ 4.1 treats any part of the 450 that is a levy outside IAS 12 (Income Taxes), such as a minimum or final tax, as operating, which would lower operating profit. The amount is unknown (open).
+**Note on taxation.** ICAP FAQ 4.1 treats any part of the 450 that is a levy outside IAS 12, such as a minimum or final tax, as operating, which would lower operating profit. The amount is unknown (open).
 
 **Mapping rules for new accounts.**
 
 1. Start from the paragraph, not the account name. Test income taxes (para 67), discontinued operations (para 68), financing (para 59) and investing (para 53) first. If none fits, it is operating (para 52).
 2. Financing covers interest on liabilities from raising finance only (para 60; B51–B52). Interest on lease liabilities is also financing (B54(c)).
 3. Investing covers returns on cash, associates and assets generating a return largely independently of our other resources (para 53; B46–B47).
-4. PPE (property, plant and equipment) is used with other resources, so its depreciation and disposal gains are operating (B48(a), B49).
+4. PPE is used with other resources, so its depreciation and disposal gains are operating (B48(a), B49).
 5. Foreign exchange differences follow the item that caused them, unless that involves undue cost or effort (B65–B66).
 6. Record the paragraph for every new account.
 
@@ -154,11 +154,11 @@ IFRS 18 has five categories (para 47): operating, investing, financing, income t
 
 ### 5.1 MPM note (paras 117–124)
 
-**Step 1. Find the MPMs.** An MPM is a subtotal of income and expenses used in public communications outside the financial statements that conveys management's view of performance (para 117). A subtotal is presumed to do so unless we rebut this with reasonable and supportable information (paras 119–120). Para 118 lists subtotals that are not MPMs, including gross profit (118(a)) and operating profit before depreciation, amortisation and IAS 36 (Impairment of Assets) impairments (118(b)).
+**Step 1. Find the MPMs.** An MPM is a subtotal of income and expenses used in public communications outside the financial statements that conveys management's view of performance (para 117). A subtotal is presumed to do so unless we rebut this with reasonable and supportable information (paras 119–120). Para 118 lists subtotals that are not MPMs, including gross profit (118(a)) and operating profit before depreciation, amortisation and IAS 36 impairments (118(b)).
 
 Public communications include management commentary, press releases and investor presentations, but not oral communications, their transcripts or social media posts (B119).
 
-**Investor presentations need judgement.** Not every investor presentation is public. In its Jun 2026 tentative agenda decision (explanatory, not IFRS text), the IFRS Interpretations Committee (IFRIC) found that presentations to a few identifiable investors, under confidentiality and not redistributed, are not public communications, and that judgement is needed (IFRIC Update, Jun 2026). The Committee concluded its discussion at its 24–25 Nov 2026 meeting (IFRIC Update, Nov 2026). The IASB (International Accounting Standards Board) is asked whether it objects (IASB agenda paper 12A, Dec 2026); the outcome is not confirmed. If it does not object, the decision is published in an addendum to the IFRIC Update, which gives no date. It is not yet final. ICAP FAQs 6.1 and 6.12 (draft, guidance) agree, add that published slides or investor packs are public, and say listing status is irrelevant. For Saher, recipients, terms and publication of each presentation are not in our files (open); record them.
+**Investor presentations need judgement.** Not every investor presentation is public. In its Jun 2026 tentative agenda decision (explanatory, not IFRS text), the IFRIC found that presentations to a few identifiable investors, under confidentiality and not redistributed, are not public communications, and that judgement is needed (IFRIC Update, Jun 2026). The Committee concluded its discussion at its 24–25 Nov 2026 meeting (IFRIC Update, Nov 2026). The IASB is asked whether it objects (IASB agenda paper 12A, Dec 2026); the outcome is not confirmed. If it does not object, the decision is published in an addendum to the IFRIC Update, which gives no date. It is not yet final. ICAP FAQs 6.1 and 6.12 (draft, guidance) agree, add that published slides or investor packs are public, and say listing status is irrelevant. For Saher, recipients, terms and publication of each presentation are not in our files (open); record them.
 
 |Measure|Rs. m|MPM?|
 |---|---:|---|
